@@ -202,9 +202,3 @@ The student should be able to explain:
 * [Cloudflare — What is the OSI model?](https://www.cloudflare.com/learning/ddos/glossary/open-systems-interconnection-model-osi/)
 
 These resources were used to study TCP/IP addressing, IPv4 subnetting, subnet masks, CIDR notation, default gateways, routing tables, routers, switches, private address ranges, and OSI layers.
-
-### Use of AI
-
-AI was used to help organize the README, improve the clarity of technical explanations, and review descriptions of IPv4 addressing, subnetting, gateways, routing, routers, switches, and OSI layers.
-
-The NetPractice configurations were solved and tested through the training interface. All AI-assisted material was reviewed to ensure that it was understood and consistent with the completed exercises.
